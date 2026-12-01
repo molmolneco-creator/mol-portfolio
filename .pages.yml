@@ -20,6 +20,9 @@ content:
       - name: year
         label: 制作年
         type: string
+      - name: date
+        label: 投稿日（並び替え用・YYYY-MM-DD）
+        type: string
       - name: category
         label: カテゴリー
         type: select
@@ -78,6 +81,9 @@ content:
         type: string
       - name: year
         label: 制作年
+        type: string
+      - name: date
+        label: 投稿日（並び替え用・YYYY-MM-DD）
         type: string
       - name: type
         label: 作品の種類
@@ -147,9 +153,6 @@ content:
       - name: visual_year
         label: ビジュアル制作年
         type: string
-      - name: visual_note
-        label: ビジュアル説明
-        type: text
       - name: works_eyebrow
         label: WORKS見出し
         type: string
