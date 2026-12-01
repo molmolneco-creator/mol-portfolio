@@ -261,3 +261,10 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 /* サムネイル比率 */
 .thumb.thumb-wide{aspect-ratio:16/9}
 .thumb.thumb-square{aspect-ratio:1/1}
+
+
+/* 左側の情報を少し上に配置 */
+.hero-copy {
+  justify-content: flex-start;
+  padding-top: 100px;
+}
