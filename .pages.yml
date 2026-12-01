@@ -1,0 +1,73 @@
+media:
+  input: assets/uploads
+  output: assets/uploads
+
+content:
+  - name: works
+    label: WORKS（お仕事）
+    type: file
+    path: data/works.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: 作品タイトル
+        type: string
+      - name: artist
+        label: アーティスト・依頼者
+        type: string
+      - name: year
+        label: 制作年
+        type: string
+      - name: category
+        label: カテゴリー
+        type: select
+        options:
+          values:
+            - label: MV
+              value: mv
+            - label: Animation
+              value: animation
+            - label: Illustration
+              value: illustration
+      - name: type
+        label: 作品の種類
+        type: string
+      - name: image
+        label: サムネイル画像
+        type: image
+      - name: roles
+        label: 担当範囲
+        type: string
+      - name: description
+        label: 作品説明
+        type: text
+      - name: video_url
+        label: YouTube URL
+        type: string
+
+  - name: personal
+    label: 自主制作
+    type: file
+    path: data/personal.json
+    format: json
+    list: true
+    fields:
+      - name: title
+        label: 作品タイトル
+        type: string
+      - name: year
+        label: 制作年
+        type: string
+      - name: type
+        label: 作品の種類
+        type: string
+      - name: image
+        label: サムネイル画像
+        type: image
+      - name: description
+        label: 作品説明
+        type: text
+      - name: video_url
+        label: YouTube URL
+        type: string
