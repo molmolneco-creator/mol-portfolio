@@ -56,5 +56,16 @@
     ],
     "roles": "イラスト、デザイン",
     "software": "CLIP STUDIO PAINT,Photoshop"
+  },
+  {
+    "title": "張りぼてのアルメリア",
+    "artist": "デカニ",
+    "year": "2024",
+    "category": "mv",
+    "type": "フルアニメーションmv",
+    "image": "assets/uploads/サムネ.jpg",
+    "video_url": "https://youtu.be/dGKnEA3qlts?si=AB1HH-dHsH8CClF4",
+    "roles": "作画・編集",
+    "software": "CLIP STUDIO PAINT,Premiere Pro"
   }
 ]
