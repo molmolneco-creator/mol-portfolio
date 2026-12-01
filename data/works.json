@@ -10,7 +10,8 @@
       "assets/uploads/絵コンテ.png"
     ],
     "video_url": "https://youtu.be/CyRusvaN1UE?si=WwKnGzQiDM3e7Lu6",
-    "roles": "絵コンテ・作画・編集"
+    "roles": "絵コンテ・作画・編集",
+    "software": "CLIP STUDIO PAINT,Premiere Pro,After Effects"
   },
   {
     "title": "アンドロメダにおやすみ",
@@ -23,7 +24,8 @@
       "assets/uploads/image.png"
     ],
     "video_url": "https://youtu.be/lNPh8R8sceI?si=AZ2eR4idQ7wEeLlG",
-    "roles": "絵コンテ・作画・編集"
+    "roles": "絵コンテ・作画・編集",
+    "software": "CLIP STUDIO PAINT,Premiere Pro"
   },
   {
     "title": "Blue",
@@ -39,7 +41,8 @@
       "assets/uploads/IMG_1296.JPG"
     ],
     "video_url": "https://youtu.be/PdlKW4VqgdU?si=n48njGt3BOL1KH3C",
-    "roles": "絵コンテ・作画・編集"
+    "roles": "絵コンテ・作画・編集",
+    "software": "CLIP STUDIO PAINT,Premiere Pro"
   },
   {
     "title": "「逃亡」ジャケット制作",
@@ -51,6 +54,7 @@
     "gallery": [
       "assets/uploads/j image sample.png"
     ],
-    "roles": "イラスト、デザイン"
+    "roles": "イラスト、デザイン",
+    "software": "CLIP STUDIO PAINT,Photoshop"
   }
 ]
