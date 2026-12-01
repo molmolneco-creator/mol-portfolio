@@ -7,9 +7,10 @@
     "software": "CLIP STUDIO PAINT,Premiere Pro,After Effects"
   },
   {
-    "title": "自主制作タイトル 02",
-    "year": "2025",
-    "type": "Animation",
-    "description": "作品の説明を入力してください。"
+    "title": "水槽",
+    "year": "2026",
+    "type": "ループアニメーション",
+    "video_file": "assets/uploads/水槽.mp4",
+    "software": "CLIP STUDIO PAINT,Premiere Pro"
   }
 ]
