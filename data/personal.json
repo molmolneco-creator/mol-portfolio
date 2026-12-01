@@ -1,18 +1,14 @@
 [
   {
-    "title": "自主制作タイトル 01",
+    "title": "just the past",
     "year": "2026",
     "type": "Experimental video",
-    "image": "",
-    "description": "作品の説明を入力してください。",
-    "video_url": ""
+    "image": "assets/uploads/IMG_9893.00_00_07_18.静止画001.png"
   },
   {
     "title": "自主制作タイトル 02",
     "year": "2025",
     "type": "Animation",
-    "image": "",
-    "description": "作品の説明を入力してください。",
-    "video_url": ""
+    "description": "作品の説明を入力してください。"
   }
 ]
