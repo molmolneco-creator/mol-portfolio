@@ -35,17 +35,36 @@ content:
         label: 作品の種類
         type: string
       - name: image
-        label: サムネイル画像
+        label: メイン画像・サムネイル
         type: image
+      - name: gallery
+        label: 追加画像（複数登録可）
+        type: image
+        options:
+          multiple:
+            max: 20
+          unique: true
+      - name: video_url
+        label: YouTube URL
+        type: string
+      - name: video_file
+        label: MP4動画ファイル
+        type: file
+        options:
+          categories:
+            - video
+          extensions:
+            - mp4
+            - webm
       - name: roles
         label: 担当範囲
+        type: string
+      - name: software
+        label: 使用ソフト
         type: string
       - name: description
         label: 作品説明
         type: text
-      - name: video_url
-        label: YouTube URL
-        type: string
 
   - name: personal
     label: 自主制作
@@ -64,14 +83,36 @@ content:
         label: 作品の種類
         type: string
       - name: image
-        label: サムネイル画像
+        label: メイン画像・サムネイル
         type: image
-      - name: description
-        label: 作品説明
-        type: text
+      - name: gallery
+        label: 追加画像（複数登録可）
+        type: image
+        options:
+          multiple:
+            max: 20
+          unique: true
       - name: video_url
         label: YouTube URL
         type: string
+      - name: video_file
+        label: MP4動画ファイル
+        type: file
+        options:
+          categories:
+            - video
+          extensions:
+            - mp4
+            - webm
+      - name: roles
+        label: 担当範囲
+        type: string
+      - name: software
+        label: 使用ソフト
+        type: string
+      - name: description
+        label: 作品説明
+        type: text
 
   - name: site
     label: PROFILE・サイト設定
@@ -116,13 +157,13 @@ content:
         label: WORKS説明
         type: string
       - name: personal_eyebrow
-        label: 自主制作見出し
+        label: 自主制作見出し（現在は非表示）
         type: string
       - name: personal_title
         label: 自主制作タイトル
         type: string
       - name: personal_description
-        label: 自主制作説明
+        label: 自主制作説明（現在は非表示）
         type: text
       - name: contact_eyebrow
         label: CONTACT見出し
