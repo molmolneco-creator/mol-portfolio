@@ -268,3 +268,7 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
   justify-content: flex-start;
   padding-top: 100px;
 }
+
+.hero-copy {
+  padding-left: 8vw;
+}
