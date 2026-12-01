@@ -41,6 +41,17 @@
     "software": "CLIP STUDIO PAINT,Premiere Pro"
   },
   {
+    "title": "キョリ",
+    "artist": "獺",
+    "year": "2025",
+    "category": "mv",
+    "type": "フルアニメーションmv",
+    "image": "assets/uploads/キョリサムネイル.png",
+    "video_url": "https://youtu.be/CsiS51JKU2g?si=eRsuJdwJaNvtxiOp",
+    "roles": "作画・編集",
+    "software": "CLIP STUDIO PAINT,Premiere Pro,blender"
+  },
+  {
     "title": "Blue",
     "artist": "蒼二才",
     "year": "2025",
@@ -80,16 +91,5 @@
     "video_url": "https://youtu.be/dGKnEA3qlts?si=AB1HH-dHsH8CClF4",
     "roles": "作画・編集",
     "software": "CLIP STUDIO PAINT,Premiere Pro"
-  },
-  {
-    "title": "キョリ",
-    "artist": "獺",
-    "year": "2025",
-    "category": "mv",
-    "type": "フルアニメーションmv",
-    "image": "assets/uploads/キョリサムネイル.png",
-    "video_url": "https://youtu.be/CsiS51JKU2g?si=eRsuJdwJaNvtxiOp",
-    "roles": "作画・編集",
-    "software": "CLIP STUDIO PAINT,Premiere Pro,blender"
   }
 ]
