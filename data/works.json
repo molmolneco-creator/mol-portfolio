@@ -7,7 +7,6 @@
     "type": "フルアニメーションmv",
     "image": "assets/uploads/オールドフィクション(2).00_01_24_15.静止画003.png",
     "roles": "絵コンテ・作画・編集",
-    "description": "作品の説明をここに入力してください。",
     "video_url": "https://youtu.be/CyRusvaN1UE?si=WwKnGzQiDM3e7Lu6"
   },
   {
@@ -18,16 +17,16 @@
     "type": "フルアニメーションmv",
     "image": "assets/uploads/blue_j.png",
     "roles": "絵コンテ・作画・編集",
-    "description": "この作品の説明を入力してください。",
     "video_url": "https://youtu.be/PdlKW4VqgdU?si=n48njGt3BOL1KH3C"
   },
   {
-    "title": "作品タイトル 03",
-    "artist": "Artist name",
-    "year": "2025",
-    "category": "illustration",
-    "type": "Illustration",
-    "roles": "イラスト",
-    "description": "この作品の説明を入力してください。"
+    "title": "アンドロメダにおやすみ",
+    "artist": "蒼二才",
+    "year": "2026",
+    "category": "mv",
+    "type": "フルアニメーションmv",
+    "image": "assets/uploads/スクリーンショット 2026-07-21 17.19.36.png",
+    "roles": "絵コンテ・作画・編集",
+    "video_url": "https://youtu.be/lNPh8R8sceI?si=AZ2eR4idQ7wEeLlG"
   }
 ]
