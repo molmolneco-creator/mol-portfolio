@@ -98,5 +98,16 @@
     "video_url": "https://youtu.be/dGKnEA3qlts?si=AB1HH-dHsH8CClF4",
     "roles": "作画・編集",
     "software": "CLIP STUDIO PAINT,Premiere Pro"
+  },
+  {
+    "title": "To The Moon",
+    "artist": "蒼二才",
+    "date": "2025-02-26",
+    "category": "mv",
+    "type": "フルアニメーションmv",
+    "image": "assets/uploads/サムネイル1.png",
+    "video_url": "https://youtu.be/TMeenBm26t0?si=7GT1lJqv0ABIsM55",
+    "roles": "絵コンテ・作画・編集",
+    "software": "CLIP STUDIO PAINT,Premiere Pro"
   }
 ]
