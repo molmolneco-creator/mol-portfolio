@@ -1,3 +1,4 @@
+
 media:
   input: assets/uploads
   output: assets/uploads
@@ -70,4 +71,77 @@ content:
         type: text
       - name: video_url
         label: YouTube URL
+        type: string
+
+  - name: site
+    label: PROFILE・サイト設定
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: portfolio_label
+        label: ポートフォリオ表記
+        type: string
+      - name: name
+        label: 表示名
+        type: string
+      - name: role
+        label: 肩書き
+        type: string
+      - name: bio
+        label: 自己紹介
+        type: text
+      - name: tools_heading
+        label: 使用ソフト見出し
+        type: string
+      - name: tools_line1
+        label: 使用ソフト1行目
+        type: string
+      - name: tools_line2
+        label: 使用ソフト2行目
+        type: string
+      - name: visual_caption
+        label: ビジュアル見出し
+        type: string
+      - name: visual_year
+        label: ビジュアル制作年
+        type: string
+      - name: visual_note
+        label: ビジュアル説明
+        type: text
+      - name: works_eyebrow
+        label: WORKS見出し
+        type: string
+      - name: works_description
+        label: WORKS説明
+        type: string
+      - name: personal_eyebrow
+        label: 自主制作見出し
+        type: string
+      - name: personal_title
+        label: 自主制作タイトル
+        type: string
+      - name: personal_description
+        label: 自主制作説明
+        type: text
+      - name: contact_eyebrow
+        label: CONTACT見出し
+        type: string
+      - name: contact_title
+        label: CONTACTタイトル
+        type: string
+      - name: contact_message
+        label: お問い合わせ案内
+        type: text
+      - name: email
+        label: メールアドレス
+        type: string
+      - name: x_url
+        label: X URL
+        type: string
+      - name: instagram_url
+        label: Instagram URL
+        type: string
+      - name: footer_year
+        label: フッター年
         type: string
