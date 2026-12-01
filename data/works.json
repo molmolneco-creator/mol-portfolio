@@ -3,7 +3,7 @@
     "title": "オールドフィクション",
     "artist": "蒼ニ才",
     "year": "2026",
-    "category": "animation",
+    "category": "mv",
     "type": "フルアニメーションmv",
     "image": "assets/uploads/オールドフィクション(2).00_01_24_15.静止画003.png",
     "roles": "絵コンテ・作画・編集",
@@ -11,13 +11,15 @@
     "video_url": "https://youtu.be/CyRusvaN1UE?si=WwKnGzQiDM3e7Lu6"
   },
   {
-    "title": "作品タイトル 02",
-    "artist": "Artist name",
-    "year": "2026",
+    "title": "Blue",
+    "artist": "蒼二才",
+    "year": "2025",
     "category": "mv",
-    "type": "Music Video",
-    "roles": "映像編集",
-    "description": "この作品の説明を入力してください。"
+    "type": "フルアニメーションmv",
+    "image": "assets/uploads/blue_j.png",
+    "roles": "絵コンテ・作画・編集",
+    "description": "この作品の説明を入力してください。",
+    "video_url": "https://youtu.be/PdlKW4VqgdU?si=n48njGt3BOL1KH3C"
   },
   {
     "title": "作品タイトル 03",
