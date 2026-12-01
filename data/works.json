@@ -6,8 +6,11 @@
     "category": "mv",
     "type": "フルアニメーションmv",
     "image": "assets/uploads/オールドフィクション(2).00_01_24_15.静止画003.png",
-    "roles": "絵コンテ・作画・編集",
-    "video_url": "https://youtu.be/CyRusvaN1UE?si=WwKnGzQiDM3e7Lu6"
+    "gallery": [
+      "assets/uploads/絵コンテ.png"
+    ],
+    "video_url": "https://youtu.be/CyRusvaN1UE?si=WwKnGzQiDM3e7Lu6",
+    "roles": "絵コンテ・作画・編集"
   },
   {
     "title": "アンドロメダにおやすみ",
@@ -16,8 +19,11 @@
     "category": "mv",
     "type": "フルアニメーションmv",
     "image": "assets/uploads/スクリーンショット 2026-07-21 17.19.36.png",
-    "roles": "絵コンテ・作画・編集",
-    "video_url": "https://youtu.be/lNPh8R8sceI?si=AZ2eR4idQ7wEeLlG"
+    "gallery": [
+      "assets/uploads/image.png"
+    ],
+    "video_url": "https://youtu.be/lNPh8R8sceI?si=AZ2eR4idQ7wEeLlG",
+    "roles": "絵コンテ・作画・編集"
   },
   {
     "title": "Blue",
@@ -26,8 +32,14 @@
     "category": "mv",
     "type": "フルアニメーションmv",
     "image": "assets/uploads/blue_j.png",
-    "roles": "絵コンテ・作画・編集",
-    "video_url": "https://youtu.be/PdlKW4VqgdU?si=n48njGt3BOL1KH3C"
+    "gallery": [
+      "assets/uploads/IMG_1293.JPG",
+      "assets/uploads/IMG_1294.JPG",
+      "assets/uploads/IMG_0130.JPG",
+      "assets/uploads/IMG_1296.JPG"
+    ],
+    "video_url": "https://youtu.be/PdlKW4VqgdU?si=n48njGt3BOL1KH3C",
+    "roles": "絵コンテ・作画・編集"
   },
   {
     "title": "「逃亡」ジャケット制作",
@@ -36,6 +48,9 @@
     "category": "illustration",
     "type": "CDジャケット",
     "image": "assets/uploads/逃亡 sample.png",
+    "gallery": [
+      "assets/uploads/j image sample.png"
+    ],
     "roles": "イラスト、デザイン"
   }
 ]
