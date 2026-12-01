@@ -1,0 +1,31 @@
+[
+  {
+    "title": "オールドフィクション",
+    "artist": "蒼ニ才",
+    "year": "2026",
+    "category": "animation",
+    "type": "フルアニメーション",
+    "image": "assets/uploads/スクリーンショット 2026-11-01 18.51.51.png",
+    "roles": "絵コンテ・作画・編集",
+    "description": "作品の説明をここに入力してください。",
+    "video_url": "https://youtu.be/CyRusvaN1UE?si=WwKnGzQiDM3e7Lu6"
+  },
+  {
+    "title": "作品タイトル 02",
+    "artist": "Artist name",
+    "year": "2026",
+    "category": "mv",
+    "type": "Music Video",
+    "roles": "映像編集",
+    "description": "この作品の説明を入力してください。"
+  },
+  {
+    "title": "作品タイトル 03",
+    "artist": "Artist name",
+    "year": "2025",
+    "category": "illustration",
+    "type": "Illustration",
+    "roles": "イラスト",
+    "description": "この作品の説明を入力してください。"
+  }
+]

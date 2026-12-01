@@ -36,7 +36,7 @@ h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.055em;font-weight:500;margin:
 .filter.active{color:#111;border-bottom:1px solid #111}
 .work-grid,.personal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:58px 3.3vw}
 .work-card{cursor:pointer;min-width:0}
-.thumb{aspect-ratio:1.12/1;position:relative;overflow:hidden;background:var(--soft);display:flex;align-items:center;justify-content:center;transition:filter .3s}
+.thumb{aspect-ratio:16/9;position:relative;overflow:hidden;background:var(--soft);display:flex;align-items:center;justify-content:center;transition:filter .3s}
 .thumb:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.16),transparent 60%);pointer-events:none}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
 .work-card:hover .thumb img{transform:scale(1.035)}
@@ -48,7 +48,7 @@ h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.055em;font-weight:500;margin:
 .personal-section{background:#f8f8f6}
 .personal-intro{font-size:12px;color:#888;margin:-20px 0 35px}
 .personal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
-.personal-card .thumb{aspect-ratio:1.75/1}
+.personal-card .thumb{aspect-ratio:16/9}
 .contact-section{padding:125px 12vw 135px;text-align:center}
 .contact-section .eyebrow{margin-bottom:14px}
 .contact-section h2{font-size:clamp(42px,6vw,70px);margin-bottom:22px}
@@ -79,3 +79,7 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 #dialog-content p{font-size:12px;line-height:2;color:#777}
 .dialog-close{position:absolute;right:12px;top:8px;border:0;background:#fff;font-size:28px;cursor:pointer;z-index:2}
 .admin-hint{font-size:10px;color:#aaa;margin-top:16px}
+
+/* サムネイル比率：映像は16:9、ジャケット・イラストは正方形 */
+.thumb.thumb-wide{aspect-ratio:16/9}
+.thumb.thumb-square{aspect-ratio:1/1}
