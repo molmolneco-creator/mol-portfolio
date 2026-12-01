@@ -1,5 +1,18 @@
 [
   {
+    "title": "「レプリカ」ジャケット制作",
+    "artist": "思想犯",
+    "year": "2026",
+    "category": "illustration",
+    "type": "CDジャケット",
+    "image": "assets/uploads/レプリカsample.png",
+    "gallery": [
+      "assets/uploads/レプリカimage sample　j.jpeg"
+    ],
+    "roles": "イラスト、デザイン",
+    "software": "CLIP STUDIO PAINT,Photoshop,Illustrator"
+  },
+  {
     "title": "オールドフィクション",
     "artist": "蒼ニ才",
     "year": "2026",
@@ -67,18 +80,5 @@
     "video_url": "https://youtu.be/dGKnEA3qlts?si=AB1HH-dHsH8CClF4",
     "roles": "作画・編集",
     "software": "CLIP STUDIO PAINT,Premiere Pro"
-  },
-  {
-    "title": "「レプリカ」ジャケット制作",
-    "artist": "思想犯",
-    "year": "2026",
-    "category": "illustration",
-    "type": "CDジャケット",
-    "image": "assets/uploads/レプリカsample.png",
-    "gallery": [
-      "assets/uploads/レプリカimage sample　j.jpeg"
-    ],
-    "roles": "イラスト、デザイン",
-    "software": "CLIP STUDIO PAINT,Photoshop,Illustrator"
   }
 ]
