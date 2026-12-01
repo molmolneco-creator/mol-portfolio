@@ -68,6 +68,24 @@ function applySite(site) {
   });
 }
 
+// 投稿日の新しい順に並べ替える
+// 日付がない作品は最後に表示する
+function sortByDate(items) {
+  return items
+    .map((item, index) => ({ item, index }))
+    .sort((a, b) => {
+      const dateA = a.item.date || "";
+      const dateB = b.item.date || "";
+
+      if (!dateA && !dateB) return a.index - b.index;
+      if (!dateA) return 1;
+      if (!dateB) return -1;
+
+      return dateB.localeCompare(dateA);
+    })
+    .map(entry => entry.item);
+}
+
 function getImages(item) {
   const images = [];
 
@@ -358,8 +376,9 @@ async function loadContent() {
     ]);
 
     applySite(site);
-    works.forEach(renderWork);
-    personal.forEach(renderPersonal);
+
+    sortByDate(works).forEach(renderWork);
+    sortByDate(personal).forEach(renderPersonal);
 
   } catch (error) {
     console.error("サイトデータを読み込めませんでした。", error);
