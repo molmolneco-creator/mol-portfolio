@@ -61,8 +61,6 @@ nav{
 
 nav a:hover,.hero-links a:hover,.contact-socials a:hover{color:#111}
 nav a:first-child{color:#111}
-.social{font-size:15px;letter-spacing:0}
-.instagram{font-size:19px}
 
 /* HERO */
 .hero{
@@ -180,7 +178,6 @@ h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.055em;font-weight:500;margin:
 
 /* PERSONAL WORKS */
 .personal-section{background:#f8f8f6}
-.personal-intro{font-size:12px;color:#888;margin:-20px 0 35px}
 .personal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
 .personal-card .thumb{aspect-ratio:16/9}
 
@@ -212,7 +209,6 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
   .wordmark{font-size:22px;gap:8px}
   .header-icon{width:29px;height:29px;flex-basis:29px}
   nav{gap:14px;font-size:9px}
-  nav .social{display:none}
 
   .hero{
     grid-template-columns:1fr;
@@ -249,23 +245,145 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 
 /* WORK MODAL */
 .work-dialog{
-  width:min(760px,92vw);
-  max-height:88vh;
+  width:min(900px,92vw);
+  max-height:90vh;
   border:0;
   padding:0;
   background:#fff;
   color:#171717;
   box-shadow:0 20px 80px #0003;
+  overflow:hidden;
 }
 
-.work-dialog::backdrop{background:#0008;backdrop-filter:blur(3px)}
-#dialog-content{padding:34px}
-#dialog-content img{width:100%;max-height:55vh;object-fit:contain;background:#f4f4f1}
-#dialog-content h3{font-size:25px;font-weight:500;margin:22px 0 8px}
-#dialog-content p{font-size:12px;line-height:2;color:#777}
-.dialog-close{position:absolute;right:12px;top:8px;border:0;background:#fff;font-size:28px;cursor:pointer;z-index:2}
+.work-dialog::backdrop{
+  background:#0008;
+  backdrop-filter:blur(3px);
+}
+
+#dialog-content{
+  padding:42px;
+  max-height:90vh;
+  overflow-y:auto;
+}
+
+#dialog-content img{
+  width:100%;
+  max-height:65vh;
+  object-fit:contain;
+  background:#f4f4f1;
+  display:block;
+}
+
+#dialog-content .detail-main-image{
+  margin-bottom:28px;
+}
+
+#dialog-content h3{
+  font-size:25px;
+  font-weight:500;
+  margin:22px 0 8px;
+}
+
+#dialog-content p{
+  font-size:12px;
+  line-height:2;
+  color:#777;
+}
+
+.detail-meta{
+  margin:0 0 22px;
+}
+
+.detail-description{
+  white-space:pre-line;
+  margin:0 0 20px;
+}
+
+.detail-info{
+  margin:5px 0;
+}
+
+.detail-heading{
+  font-size:10px;
+  font-weight:500;
+  letter-spacing:.16em;
+  color:#999;
+  margin:35px 0 16px;
+}
+
+.detail-gallery{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin-bottom:30px;
+}
+
+.detail-gallery img{
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:contain;
+  background:#f4f4f1;
+}
+
+.detail-video{
+  display:block;
+  width:100%;
+  max-height:65vh;
+  background:#111;
+  margin:20px 0 30px;
+}
+
+.detail-youtube{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  border:0;
+  margin:20px 0 30px;
+  background:#111;
+}
+
+.dialog-close{
+  position:sticky;
+  float:right;
+  right:12px;
+  top:8px;
+  margin:8px 12px -42px 0;
+  border:0;
+  background:#fff;
+  font-size:28px;
+  cursor:pointer;
+  z-index:2;
+  line-height:1;
+}
+
 .admin-hint{font-size:10px;color:#aaa;margin-top:16px}
 
 /* THUMBNAIL RATIOS */
 .thumb.thumb-wide{aspect-ratio:16/9}
 .thumb.thumb-square{aspect-ratio:1/1}
+
+/* MODAL MOBILE */
+@media(max-width:600px){
+  .work-dialog{
+    width:96vw;
+    max-height:92vh;
+  }
+
+  #dialog-content{
+    padding:25px 18px;
+    max-height:92vh;
+  }
+
+  #dialog-content h3{
+    font-size:22px;
+  }
+
+  .detail-gallery{
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+
+  .detail-gallery img{
+    aspect-ratio:4/3;
+  }
+}
