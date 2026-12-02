@@ -4,14 +4,45 @@
     "year": "2026",
     "type": "ループアニメーション",
     "image": "assets/uploads/IMG_9893.00_00_07_18.静止画001.png",
-    "software": "CLIP STUDIO PAINT,Premiere Pro,After Effects"
+    "roles": [
+      "作画",
+      "編集"
+    ],
+    "software": [
+      "CLIP STUDIO PAINT",
+      "Premiere Pro",
+      "After Effects"
+    ]
   },
   {
     "title": "水槽",
     "year": "2026",
+    "date": "2026-10-17",
     "type": "ループアニメーション",
     "image": "assets/uploads/水槽.jpg",
     "video_file": "assets/uploads/水槽.mp4",
-    "software": "CLIP STUDIO PAINT,Premiere Pro"
+    "roles": [
+      "作画",
+      "編集"
+    ],
+    "software": [
+      "CLIP STUDIO PAINT",
+      "Premiere Pro"
+    ]
+  },
+  {
+    "title": "more",
+    "date": "2026-12-30",
+    "type": "オリジナル楽曲mv",
+    "image": "assets/uploads/サムネイル.jpg",
+    "video_url": "https://youtu.be/4NxARJU7MN0?si=R8fsSiIHgGfUHajL",
+    "roles": [
+      "作画",
+      "編集"
+    ],
+    "software": [
+      "CLIP STUDIO PAINT",
+      "Premiere Pro"
+    ]
   }
 ]
