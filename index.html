@@ -43,9 +43,7 @@
       </div>
 
       <div class="hero-visual">
-        <video class="hero-video" autoplay muted loop playsinline>
-          <source src="assets/uploads/walk.mp4" type="video/mp4">
-        </video>
+        <div class="hero-media" id="hero-media"></div>
         <div class="visual-caption">
           <span id="site-visual-caption">SELECTED VISUALS</span>
           <span id="site-visual-year">2026</span>
@@ -101,6 +99,10 @@
     <button class="dialog-close" aria-label="閉じる">×</button>
     <div id="dialog-content"></div>
   </dialog>
+
+  <button id="cursor-character" class="cursor-character" type="button" aria-label="キャラクター画像を切り替える" hidden>
+    <img id="cursor-character-image" alt="">
+  </button>
 
   <footer>
     <a href="#top">mol.</a>

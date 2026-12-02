@@ -60,10 +60,52 @@ content:
             - mp4
             - webm
       - name: roles
-        label: 担当範囲
+        label: 担当範囲（複数選択可）
+        type: select
+        options:
+          multiple: true
+          values:
+            - label: イメージボード
+              value: イメージボード
+            - label: 絵コンテ
+              value: 絵コンテ
+            - label: 作画
+              value: 作画
+            - label: 編集
+              value: 編集
+            - label: 撮影
+              value: 撮影
+            - label: イラスト
+              value: イラスト
+      - name: roles_other
+        label: 担当範囲（自由入力）
         type: string
       - name: software
-        label: 使用ソフト
+        label: 使用ツール（複数選択可）
+        type: select
+        options:
+          multiple: true
+          values:
+            - label: CLIP STUDIO PAINT
+              value: CLIP STUDIO PAINT
+            - label: Premiere Pro
+              value: Premiere Pro
+            - label: After Effects
+              value: After Effects
+            - label: Photoshop
+              value: Photoshop
+            - label: Illustrator
+              value: Illustrator
+            - label: Blender
+              value: Blender
+            - label: Live2D
+              value: Live2D
+            - label: Logic Pro
+              value: Logic Pro
+            - label: Max
+              value: Max
+      - name: software_other
+        label: 使用ツール（自由入力）
         type: string
       - name: description
         label: 作品説明
@@ -111,10 +153,52 @@ content:
             - mp4
             - webm
       - name: roles
-        label: 担当範囲
+        label: 担当範囲（複数選択可）
+        type: select
+        options:
+          multiple: true
+          values:
+            - label: イメージボード
+              value: イメージボード
+            - label: 絵コンテ
+              value: 絵コンテ
+            - label: 作画
+              value: 作画
+            - label: 編集
+              value: 編集
+            - label: 撮影
+              value: 撮影
+            - label: イラスト
+              value: イラスト
+      - name: roles_other
+        label: 担当範囲（自由入力）
         type: string
       - name: software
-        label: 使用ソフト
+        label: 使用ツール（複数選択可）
+        type: select
+        options:
+          multiple: true
+          values:
+            - label: CLIP STUDIO PAINT
+              value: CLIP STUDIO PAINT
+            - label: Premiere Pro
+              value: Premiere Pro
+            - label: After Effects
+              value: After Effects
+            - label: Photoshop
+              value: Photoshop
+            - label: Illustrator
+              value: Illustrator
+            - label: Blender
+              value: Blender
+            - label: Live2D
+              value: Live2D
+            - label: Logic Pro
+              value: Logic Pro
+            - label: Max
+              value: Max
+      - name: software_other
+        label: 使用ツール（自由入力）
         type: string
       - name: description
         label: 作品説明
@@ -147,6 +231,55 @@ content:
       - name: tools_line2
         label: 使用ソフト2行目
         type: string
+      - name: visual_media
+        label: About Me横のメディア（MP4・GIF・PNG・JPG）
+        type: file
+        description: MP4・GIF・PNG・JPG/JPEGを登録できます。空欄の場合は現在の動画を表示します。
+        options:
+          extensions:
+            - mp4
+            - webm
+            - gif
+            - png
+            - jpg
+            - jpeg
+      - name: cursor_desktop_image
+        label: PCカーソル追従画像（透過PNG・GIF）
+        type: file
+        description: PCでカーソルを追いかける画像。空欄なら追従演出は表示しません。
+        options:
+          extensions:
+            - png
+            - gif
+      - name: cursor_mobile_image
+        label: スマホ通常画像（PNG・GIF）
+        type: file
+        description: スマホ画面の端に表示する画像。空欄の場合はPC用画像を使用します。
+        options:
+          extensions:
+            - png
+            - gif
+      - name: cursor_mobile_tap_image
+        label: スマホタップ後の画像（PNG・GIF）
+        type: file
+        description: キャラクターをタップしたときに切り替わる画像。
+        options:
+          extensions:
+            - png
+            - gif
+      - name: cursor_size
+        label: キャラクター表示サイズ（px）
+        type: number
+        description: PC・スマホ共通の基本サイズ。目安は80〜160。
+      - name: cursor_mobile_position
+        label: スマホでの表示位置
+        type: select
+        options:
+          values:
+            - label: 右下
+              value: right
+            - label: 左下
+              value: left
       - name: visual_caption
         label: ビジュアル見出し
         type: string

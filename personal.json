@@ -1,18 +1,24 @@
 [
   {
-    "title": "自主制作タイトル 01",
+    "title": "just the past",
     "year": "2026",
-    "type": "Experimental video",
-    "image": "",
-    "description": "作品の説明を入力してください。",
-    "video_url": ""
+    "type": "ループアニメーション",
+    "image": "assets/uploads/IMG_9893.00_00_07_18.静止画001.png",
+    "software": [
+      "CLIP STUDIO PAINT",
+      "Premiere Pro",
+      "After Effects"
+    ]
   },
   {
-    "title": "自主制作タイトル 02",
-    "year": "2025",
-    "type": "Animation",
-    "image": "",
-    "description": "作品の説明を入力してください。",
-    "video_url": ""
+    "title": "水槽",
+    "year": "2026",
+    "type": "ループアニメーション",
+    "image": "assets/uploads/水槽.jpg",
+    "video_file": "assets/uploads/水槽.mp4",
+    "software": [
+      "CLIP STUDIO PAINT",
+      "Premiere Pro"
+    ]
   }
 ]

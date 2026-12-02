@@ -8,6 +8,9 @@ const grid = document.querySelector("#work-grid");
 const pgrid = document.querySelector("#personal-grid");
 const dialog = document.querySelector("#work-dialog");
 const dialogContent = document.querySelector("#dialog-content");
+const heroMedia = document.querySelector("#hero-media");
+const cursorCharacter = document.querySelector("#cursor-character");
+const cursorCharacterImage = document.querySelector("#cursor-character-image");
 
 function setText(id, value, multiline = false) {
   const el = document.getElementById(id);
@@ -31,6 +34,128 @@ function escapeHtml(s) {
     '"': "&quot;",
     "'": "&#39;"
   }[c]));
+}
+
+function isVideoFile(path) {
+  return /\.(mp4|webm)(?:[?#].*)?$/i.test(path || "");
+}
+
+function setHeroMedia(path) {
+  if (!heroMedia) return;
+  heroMedia.replaceChildren();
+
+  const mediaPath = path || "assets/uploads/walk.mp4";
+  if (isVideoFile(mediaPath)) {
+    const video = document.createElement("video");
+    video.className = "hero-video";
+    video.autoplay = true;
+    video.muted = true;
+    video.loop = true;
+    video.playsInline = true;
+    video.setAttribute("playsinline", "");
+    video.preload = "metadata";
+
+    const source = document.createElement("source");
+    source.src = mediaPath;
+    source.type = /\.webm(?:[?#].*)?$/i.test(mediaPath) ? "video/webm" : "video/mp4";
+    video.appendChild(source);
+    heroMedia.appendChild(video);
+  } else {
+    const image = document.createElement("img");
+    image.className = "hero-image";
+    image.src = mediaPath;
+    image.alt = "About Me visual";
+    image.loading = "eager";
+    heroMedia.appendChild(image);
+  }
+}
+
+function normalizeList(value) {
+  if (Array.isArray(value)) {
+    return value.flatMap(entry => normalizeList(entry));
+  }
+  if (typeof value !== "string" || !value.trim()) return [];
+  return value.split(/[,、・;；\n]/).map(entry => entry.trim()).filter(Boolean);
+}
+
+function combineValues(selected, custom) {
+  return [...new Set([...normalizeList(selected), ...normalizeList(custom)])];
+}
+
+function setupCursorCharacter(site) {
+  if (!cursorCharacter || !cursorCharacterImage) return;
+
+  const desktopImage = site.cursor_desktop_image || "";
+  const mobileImage = site.cursor_mobile_image || desktopImage;
+  const tapImage = site.cursor_mobile_tap_image || "";
+  const size = Math.min(240, Math.max(48, Number(site.cursor_size) || 112));
+  const mobilePosition = site.cursor_mobile_position === "left" ? "left" : "right";
+
+  cursorCharacter.hidden = true;
+  cursorCharacterImage.removeAttribute("src");
+  cursorCharacter.style.setProperty("--cursor-size", `${size}px`);
+  cursorCharacter.classList.remove("cursor-character-left");
+  cursorCharacter.classList.toggle("cursor-character-left", mobilePosition === "left");
+
+  const isMobile = window.matchMedia("(max-width: 760px), (pointer: coarse)").matches;
+
+  if (isMobile) {
+    const initialImage = mobileImage || tapImage;
+    if (!initialImage) return;
+
+    cursorCharacterImage.src = initialImage;
+    cursorCharacter.hidden = false;
+    cursorCharacter.classList.add("cursor-character-mobile");
+    cursorCharacter.setAttribute("aria-label", tapImage ? "キャラクター画像を切り替える" : "キャラクター");
+
+    let showingTapImage = false;
+    cursorCharacter.onclick = () => {
+      if (!tapImage) return;
+      showingTapImage = !showingTapImage;
+      cursorCharacterImage.src = showingTapImage ? tapImage : initialImage;
+    };
+    return;
+  }
+
+  cursorCharacter.classList.remove("cursor-character-mobile");
+  cursorCharacter.onclick = null;
+  if (!desktopImage) return;
+
+  cursorCharacterImage.src = desktopImage;
+  cursorCharacter.hidden = false;
+  cursorCharacter.setAttribute("aria-hidden", "true");
+  cursorCharacter.style.pointerEvents = "none";
+
+  let currentX = window.innerWidth / 2;
+  let currentY = window.innerHeight / 2;
+  let targetX = currentX;
+  let targetY = currentY;
+  let animationFrame = null;
+
+  cursorCharacter.style.left = `${currentX}px`;
+  cursorCharacter.style.top = `${currentY}px`;
+
+  const move = event => {
+    targetX = event.clientX;
+    targetY = event.clientY;
+
+    if (animationFrame !== null) return;
+    const animate = () => {
+      currentX += (targetX - currentX) * 0.16;
+      currentY += (targetY - currentY) * 0.16;
+      cursorCharacter.style.left = `${currentX}px`;
+      cursorCharacter.style.top = `${currentY}px`;
+
+      if (Math.abs(targetX - currentX) > 0.5 || Math.abs(targetY - currentY) > 0.5) {
+        animationFrame = requestAnimationFrame(animate);
+      } else {
+        animationFrame = null;
+      }
+    };
+    animationFrame = requestAnimationFrame(animate);
+  };
+
+  document.addEventListener("mousemove", move, { passive: true });
 }
 
 function applySite(site) {
@@ -66,6 +191,9 @@ function applySite(site) {
   document.querySelectorAll("[data-social]").forEach(a => {
     a.href = urls[a.dataset.social] || "#";
   });
+
+  setHeroMedia(site.visual_media);
+  setupCursorCharacter(site);
 }
 
 // 投稿日の新しい順に並べ替える
@@ -250,19 +378,20 @@ function openDetails(item) {
     dialogContent.appendChild(desc);
   }
 
-  if (item.roles) {
-    const roles = document.createElement("p");
-    roles.className = "detail-info";
-    roles.textContent = "担当範囲："
-      + (Array.isArray(item.roles) ? item.roles.join("・") : item.roles);
-    dialogContent.appendChild(roles);
+  const roles = combineValues(item.roles, item.roles_other);
+  if (roles.length) {
+    const rolesEl = document.createElement("p");
+    rolesEl.className = "detail-info";
+    rolesEl.textContent = "担当範囲：" + roles.join("・");
+    dialogContent.appendChild(rolesEl);
   }
 
-  if (item.software) {
-    const software = document.createElement("p");
-    software.className = "detail-info";
-    software.textContent = "使用ソフト：" + item.software;
-    dialogContent.appendChild(software);
+  const software = combineValues(item.software, item.software_other);
+  if (software.length) {
+    const softwareEl = document.createElement("p");
+    softwareEl.className = "detail-info";
+    softwareEl.textContent = "使用ツール：" + software.join("・");
+    dialogContent.appendChild(softwareEl);
   }
 
   if (images.length > 1) {
