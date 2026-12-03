@@ -87,6 +87,7 @@ function setupCursorCharacter(site) {
 
   const desktopImage = site.cursor_desktop_image || "";
   const mobileImage = site.cursor_mobile_image || desktopImage;
+  // This image is shared by desktop click and mobile tap.
   const tapImage = site.cursor_mobile_tap_image || "";
   const size = Math.min(240, Math.max(48, Number(site.cursor_size) || 112));
   const mobilePosition = site.cursor_mobile_position === "left" ? "left" : "right";
@@ -94,38 +95,46 @@ function setupCursorCharacter(site) {
   cursorCharacter.hidden = true;
   cursorCharacterImage.removeAttribute("src");
   cursorCharacter.style.setProperty("--cursor-size", `${size}px`);
-  cursorCharacter.classList.remove("cursor-character-left");
+  cursorCharacter.classList.remove(
+    "cursor-character-left",
+    "cursor-character-mobile",
+    "is-clickable"
+  );
   cursorCharacter.classList.toggle("cursor-character-left", mobilePosition === "left");
 
   const isMobile = window.matchMedia("(max-width: 760px), (pointer: coarse)").matches;
+  const initialImage = isMobile ? (mobileImage || desktopImage) : desktopImage;
 
-  if (isMobile) {
-    const initialImage = mobileImage || tapImage;
-    if (!initialImage) return;
+  if (!initialImage) return;
 
-    cursorCharacterImage.src = initialImage;
-    cursorCharacter.hidden = false;
-    cursorCharacter.classList.add("cursor-character-mobile");
-    cursorCharacter.setAttribute("aria-label", tapImage ? "キャラクター画像を切り替える" : "キャラクター");
+  let showingTapImage = false;
+  cursorCharacterImage.src = initialImage;
+  cursorCharacter.hidden = false;
+  cursorCharacter.setAttribute("aria-label", tapImage
+    ? "キャラクター画像を切り替える"
+    : "キャラクター");
 
-    let showingTapImage = false;
+  // Make the character clickable on both desktop and mobile when a second image exists.
+  if (tapImage) {
+    cursorCharacter.classList.add("is-clickable");
+    cursorCharacter.style.pointerEvents = "auto";
+    cursorCharacter.style.cursor = "pointer";
     cursorCharacter.onclick = () => {
-      if (!tapImage) return;
       showingTapImage = !showingTapImage;
       cursorCharacterImage.src = showingTapImage ? tapImage : initialImage;
     };
+  } else {
+    cursorCharacter.onclick = null;
+    cursorCharacter.style.pointerEvents = isMobile ? "auto" : "none";
+    cursorCharacter.style.cursor = "default";
+  }
+
+  if (isMobile) {
+    cursorCharacter.classList.add("cursor-character-mobile");
     return;
   }
 
-  cursorCharacter.classList.remove("cursor-character-mobile");
-  cursorCharacter.onclick = null;
-  if (!desktopImage) return;
-
-  cursorCharacterImage.src = desktopImage;
-  cursorCharacter.hidden = false;
-  cursorCharacter.setAttribute("aria-hidden", "true");
-  cursorCharacter.style.pointerEvents = "none";
-
+  // Desktop: follow the pointer while remaining clickable.
   let currentX = window.innerWidth / 2;
   let currentY = window.innerHeight / 2;
   let targetX = currentX;
@@ -140,24 +149,28 @@ function setupCursorCharacter(site) {
     targetY = event.clientY;
 
     if (animationFrame !== null) return;
+
     const animate = () => {
       currentX += (targetX - currentX) * 0.16;
       currentY += (targetY - currentY) * 0.16;
       cursorCharacter.style.left = `${currentX}px`;
       cursorCharacter.style.top = `${currentY}px`;
 
-      if (Math.abs(targetX - currentX) > 0.5 || Math.abs(targetY - currentY) > 0.5) {
+      if (
+        Math.abs(targetX - currentX) > 0.5 ||
+        Math.abs(targetY - currentY) > 0.5
+      ) {
         animationFrame = requestAnimationFrame(animate);
       } else {
         animationFrame = null;
       }
     };
+
     animationFrame = requestAnimationFrame(animate);
   };
 
   document.addEventListener("mousemove", move, { passive: true });
 }
-
 function applySite(site) {
   setText("site-portfolio-label", site.portfolio_label);
   setText("site-name", site.name);

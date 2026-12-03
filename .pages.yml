@@ -260,9 +260,9 @@ content:
             - png
             - gif
       - name: cursor_mobile_tap_image
-        label: スマホタップ後の画像（PNG・GIF）
+        label: PCクリック・スマホタップ後の画像（PNG・GIF）
         type: file
-        description: キャラクターをタップしたときに切り替わる画像。
+        description: PCでは追従キャラクターをクリック、スマホでは画面端のキャラクターをタップしたときに切り替わる画像。
         options:
           extensions:
             - png
