@@ -73,6 +73,13 @@
     "category": "mv",
     "type": "フルアニメーションmv",
     "image": "assets/uploads/キョリサムネイル.png",
+    "gallery": [
+      "assets/uploads/キョリimage.png",
+      "assets/uploads/1.png",
+      "assets/uploads/2.png",
+      "assets/uploads/3.png",
+      "assets/uploads/back.png"
+    ],
     "video_url": "https://youtu.be/CsiS51JKU2g?si=eRsuJdwJaNvtxiOp",
     "roles": [
       "作画",
