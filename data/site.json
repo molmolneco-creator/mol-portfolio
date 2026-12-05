@@ -8,6 +8,8 @@
   "tools_line2": "Photoshop　 Blender　 Live2D",
   "visual_media": "assets/uploads/ラフ.png",
   "visual_scale": 1,
+  "visual_width_desktop": 60,
+  "visual_width_mobile": 100,
   "cursor_desktop_image": "assets/uploads/こうもりぼん.gif",
   "cursor_mobile_image": "assets/uploads/こうもりぼん.gif",
   "cursor_mobile_tap_image": "assets/uploads/こうもりぼん　落ち込み.png",
