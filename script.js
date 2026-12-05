@@ -161,8 +161,8 @@ function setupCursorCharacter(site) {
     if (animationFrame !== null) return;
 
     const animate = () => {
-      currentX += (targetX - currentX) * 0.14;
-      currentY += (targetY - currentY) * 0.14;
+      currentX += (targetX - currentX) * 0.005;
+      currentY += (targetY - currentY) * 0.005;
       cursorCharacter.style.left = `${currentX}px`;
       cursorCharacter.style.top = `${currentY}px`;
 
