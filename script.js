@@ -49,9 +49,17 @@ function setHeroMedia(path, site = {}) {
     const desktopHeight = Math.min(1400, Math.max(300, Number(site.visual_height_desktop) || 620));
     const mobileHeight = Math.min(1000, Math.max(200, Number(site.visual_height_mobile) || 480));
     const scale = Math.min(2.5, Math.max(0.5, Number(site.visual_scale) || 1));
+    const desktopWidth = Math.min(100, Math.max(30, Number(site.visual_width_desktop) || 100));
+    const mobileWidth = Math.min(100, Math.max(30, Number(site.visual_width_mobile) || 100));
+    const positionX = Math.min(100, Math.max(0, Number(site.visual_position_x ?? 50)));
+    const positionY = Math.min(100, Math.max(0, Number(site.visual_position_y ?? 50)));
     heroVisual.style.setProperty("--hero-visual-height-desktop", `${desktopHeight}px`);
     heroVisual.style.setProperty("--hero-visual-height-mobile", `${mobileHeight}px`);
+    heroVisual.style.setProperty("--hero-visual-width-desktop", `${desktopWidth}%`);
+    heroVisual.style.setProperty("--hero-visual-width-mobile", `${mobileWidth}%`);
     heroVisual.style.setProperty("--hero-image-scale", String(scale));
+    heroVisual.style.setProperty("--hero-position-x", `${positionX}%`);
+    heroVisual.style.setProperty("--hero-position-y", `${positionY}%`);
   }
 
   const mediaPath = path || "assets/uploads/walk.mp4";

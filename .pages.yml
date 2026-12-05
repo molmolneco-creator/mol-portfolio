@@ -251,6 +251,22 @@ content:
     label: 扉絵メディアの拡大率
     type: number
     description: 1が標準。1.2で少し拡大、0.9で少し縮小。
+  - name: visual_width_desktop
+    label: 扉絵の横幅（PC・%）
+    type: number
+    description: 30〜100。100で右カラムいっぱいに表示します。
+  - name: visual_width_mobile
+    label: 扉絵の横幅（スマホ・%）
+    type: number
+    description: 30〜100。100で画面幅いっぱいに表示します。
+  - name: visual_position_x
+    label: 扉絵の表示位置（左右・0〜100）
+    type: number
+    description: 50が中央。数字を小さくすると左側、大きくすると右側を表示します。
+  - name: visual_position_y
+    label: 扉絵の表示位置（上下・0〜100）
+    type: number
+    description: 50が中央。数字を小さくすると上側、大きくすると下側を表示します。
   - name: cursor_desktop_image
     label: PCカーソル追従画像（透過PNG・GIF）
     type: file
