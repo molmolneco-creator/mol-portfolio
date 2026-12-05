@@ -1,354 +1,335 @@
-
 media:
   input: assets/uploads
   output: assets/uploads
-
 content:
-  - name: works
-    label: WORKS（お仕事）
+- name: works
+  label: WORKS（お仕事）
+  type: file
+  path: data/works.json
+  format: json
+  fields:
+  - name: title
+    label: 作品タイトル
+    type: string
+  - name: artist
+    label: アーティスト・依頼者
+    type: string
+  - name: year
+    label: 制作年
+    type: string
+  - name: date
+    label: 投稿日（並び替え用・YYYY-MM-DD）
+    type: string
+  - name: category
+    label: カテゴリー
+    type: select
+    options:
+      values:
+      - label: MV
+        value: mv
+      - label: Animation
+        value: animation
+      - label: Illustration
+        value: illustration
+  - name: type
+    label: 作品の種類
+    type: string
+  - name: image
+    label: メイン画像・サムネイル
+    type: image
+  - name: gallery
+    label: 追加画像（複数登録可）
+    type: image
+    options:
+      multiple:
+        max: 20
+      unique: true
+  - name: video_url
+    label: YouTube URL
+    type: string
+  - name: video_file
+    label: MP4動画ファイル
     type: file
-    path: data/works.json
-    format: json
-    fields:
-      - name: items
-        label: 作品一覧
-        type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{title}"
-        fields:
-                - name: title
-                  label: 作品タイトル
-                  type: string
-                - name: artist
-                  label: アーティスト・依頼者
-                  type: string
-                - name: year
-                  label: 制作年
-                  type: string
-                - name: date
-                  label: 投稿日（並び替え用・YYYY-MM-DD）
-                  type: string
-                - name: category
-                  label: カテゴリー
-                  type: select
-                  options:
-                    values:
-                      - label: MV
-                        value: mv
-                      - label: Animation
-                        value: animation
-                      - label: Illustration
-                        value: illustration
-                - name: type
-                  label: 作品の種類
-                  type: string
-                - name: image
-                  label: メイン画像・サムネイル
-                  type: image
-                - name: gallery
-                  label: 追加画像（複数登録可）
-                  type: image
-                  options:
-                    multiple:
-                      max: 20
-                    unique: true
-                - name: video_url
-                  label: YouTube URL
-                  type: string
-                - name: video_file
-                  label: MP4動画ファイル
-                  type: file
-                  options:
-                    categories:
-                      - video
-                    extensions:
-                      - mp4
-                      - webm
-                - name: roles
-                  label: 担当範囲（複数選択可）
-                  type: select
-                  options:
-                    multiple: true
-                    values:
-                      - label: イメージボード
-                        value: イメージボード
-                      - label: 絵コンテ
-                        value: 絵コンテ
-                      - label: 作画
-                        value: 作画
-                      - label: 編集
-                        value: 編集
-                      - label: 撮影
-                        value: 撮影
-                      - label: イラスト
-                        value: イラスト
-                - name: roles_other
-                  label: 担当範囲（自由入力）
-                  type: string
-                - name: software
-                  label: 使用ツール（複数選択可）
-                  type: select
-                  options:
-                    multiple: true
-                    values:
-                      - label: CLIP STUDIO PAINT
-                        value: CLIP STUDIO PAINT
-                      - label: Premiere Pro
-                        value: Premiere Pro
-                      - label: After Effects
-                        value: After Effects
-                      - label: Photoshop
-                        value: Photoshop
-                      - label: Illustrator
-                        value: Illustrator
-                      - label: Blender
-                        value: Blender
-                      - label: Live2D
-                        value: Live2D
-                      - label: Logic Pro
-                        value: Logic Pro
-                      - label: Max
-                        value: Max
-                - name: software_other
-                  label: 使用ツール（自由入力）
-                  type: string
-                - name: description
-                  label: 作品説明
-                  type: text
-
-  - name: personal
-    label: 自主制作
+    options:
+      categories:
+      - video
+      extensions:
+      - mp4
+      - webm
+  - name: roles
+    label: 担当範囲（複数選択可）
+    type: select
+    options:
+      multiple: true
+      values:
+      - label: イメージボード
+        value: イメージボード
+      - label: 絵コンテ
+        value: 絵コンテ
+      - label: 作画
+        value: 作画
+      - label: 編集
+        value: 編集
+      - label: 撮影
+        value: 撮影
+      - label: イラスト
+        value: イラスト
+  - name: roles_other
+    label: 担当範囲（自由入力）
+    type: string
+  - name: software
+    label: 使用ツール（複数選択可）
+    type: select
+    options:
+      multiple: true
+      values:
+      - label: CLIP STUDIO PAINT
+        value: CLIP STUDIO PAINT
+      - label: Premiere Pro
+        value: Premiere Pro
+      - label: After Effects
+        value: After Effects
+      - label: Photoshop
+        value: Photoshop
+      - label: Illustrator
+        value: Illustrator
+      - label: Blender
+        value: Blender
+      - label: Live2D
+        value: Live2D
+      - label: Logic Pro
+        value: Logic Pro
+      - label: Max
+        value: Max
+  - name: software_other
+    label: 使用ツール（自由入力）
+    type: string
+  - name: description
+    label: 作品説明
+    type: text
+  list: true
+- name: personal
+  label: 自主制作
+  type: file
+  path: data/personal.json
+  format: json
+  fields:
+  - name: title
+    label: 作品タイトル
+    type: string
+  - name: year
+    label: 制作年
+    type: string
+  - name: date
+    label: 投稿日（並び替え用・YYYY-MM-DD）
+    type: string
+  - name: type
+    label: 作品の種類
+    type: string
+  - name: image
+    label: メイン画像・サムネイル
+    type: image
+  - name: gallery
+    label: 追加画像（複数登録可）
+    type: image
+    options:
+      multiple:
+        max: 20
+      unique: true
+  - name: video_url
+    label: YouTube URL
+    type: string
+  - name: video_file
+    label: MP4動画ファイル
     type: file
-    path: data/personal.json
-    format: json
-    fields:
-      - name: items
-        label: 自主制作一覧
-        type: object
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{title}"
-        fields:
-                - name: title
-                  label: 作品タイトル
-                  type: string
-                - name: year
-                  label: 制作年
-                  type: string
-                - name: date
-                  label: 投稿日（並び替え用・YYYY-MM-DD）
-                  type: string
-                - name: type
-                  label: 作品の種類
-                  type: string
-                - name: image
-                  label: メイン画像・サムネイル
-                  type: image
-                - name: gallery
-                  label: 追加画像（複数登録可）
-                  type: image
-                  options:
-                    multiple:
-                      max: 20
-                    unique: true
-                - name: video_url
-                  label: YouTube URL
-                  type: string
-                - name: video_file
-                  label: MP4動画ファイル
-                  type: file
-                  options:
-                    categories:
-                      - video
-                    extensions:
-                      - mp4
-                      - webm
-                - name: roles
-                  label: 担当範囲（複数選択可）
-                  type: select
-                  options:
-                    multiple: true
-                    values:
-                      - label: イメージボード
-                        value: イメージボード
-                      - label: 絵コンテ
-                        value: 絵コンテ
-                      - label: 作画
-                        value: 作画
-                      - label: 編集
-                        value: 編集
-                      - label: 撮影
-                        value: 撮影
-                      - label: イラスト
-                        value: イラスト
-                - name: roles_other
-                  label: 担当範囲（自由入力）
-                  type: string
-                - name: software
-                  label: 使用ツール（複数選択可）
-                  type: select
-                  options:
-                    multiple: true
-                    values:
-                      - label: CLIP STUDIO PAINT
-                        value: CLIP STUDIO PAINT
-                      - label: Premiere Pro
-                        value: Premiere Pro
-                      - label: After Effects
-                        value: After Effects
-                      - label: Photoshop
-                        value: Photoshop
-                      - label: Illustrator
-                        value: Illustrator
-                      - label: Blender
-                        value: Blender
-                      - label: Live2D
-                        value: Live2D
-                      - label: Logic Pro
-                        value: Logic Pro
-                      - label: Max
-                        value: Max
-                - name: software_other
-                  label: 使用ツール（自由入力）
-                  type: string
-                - name: description
-                  label: 作品説明
-                  type: text
-
-  - name: site
-    label: PROFILE・サイト設定
+    options:
+      categories:
+      - video
+      extensions:
+      - mp4
+      - webm
+  - name: roles
+    label: 担当範囲（複数選択可）
+    type: select
+    options:
+      multiple: true
+      values:
+      - label: イメージボード
+        value: イメージボード
+      - label: 絵コンテ
+        value: 絵コンテ
+      - label: 作画
+        value: 作画
+      - label: 編集
+        value: 編集
+      - label: 撮影
+        value: 撮影
+      - label: イラスト
+        value: イラスト
+  - name: roles_other
+    label: 担当範囲（自由入力）
+    type: string
+  - name: software
+    label: 使用ツール（複数選択可）
+    type: select
+    options:
+      multiple: true
+      values:
+      - label: CLIP STUDIO PAINT
+        value: CLIP STUDIO PAINT
+      - label: Premiere Pro
+        value: Premiere Pro
+      - label: After Effects
+        value: After Effects
+      - label: Photoshop
+        value: Photoshop
+      - label: Illustrator
+        value: Illustrator
+      - label: Blender
+        value: Blender
+      - label: Live2D
+        value: Live2D
+      - label: Logic Pro
+        value: Logic Pro
+      - label: Max
+        value: Max
+  - name: software_other
+    label: 使用ツール（自由入力）
+    type: string
+  - name: description
+    label: 作品説明
+    type: text
+  list: true
+- name: site
+  label: PROFILE・サイト設定
+  type: file
+  path: data/site.json
+  format: json
+  fields:
+  - name: portfolio_label
+    label: ポートフォリオ表記
+    type: string
+  - name: name
+    label: 表示名
+    type: string
+  - name: role
+    label: 肩書き
+    type: string
+  - name: bio
+    label: 自己紹介
+    type: text
+  - name: tools_heading
+    label: 使用ソフト見出し
+    type: string
+  - name: tools_line1
+    label: 使用ソフト1行目
+    type: string
+  - name: tools_line2
+    label: 使用ソフト2行目
+    type: string
+  - name: visual_media
+    label: About Me横のメディア（MP4・GIF・PNG・JPG）
     type: file
-    path: data/site.json
-    format: json
-    fields:
-      - name: portfolio_label
-        label: ポートフォリオ表記
-        type: string
-      - name: name
-        label: 表示名
-        type: string
-      - name: role
-        label: 肩書き
-        type: string
-      - name: bio
-        label: 自己紹介
-        type: text
-      - name: tools_heading
-        label: 使用ソフト見出し
-        type: string
-      - name: tools_line1
-        label: 使用ソフト1行目
-        type: string
-      - name: tools_line2
-        label: 使用ソフト2行目
-        type: string
-      - name: visual_media
-        label: About Me横のメディア（MP4・GIF・PNG・JPG）
-        type: file
-        description: MP4・GIF・PNG・JPG/JPEGを登録できます。空欄の場合は現在の動画を表示します。
-        options:
-          extensions:
-            - mp4
-            - webm
-            - gif
-            - png
-            - jpg
-            - jpeg
-      - name: visual_height_desktop
-        label: 扉絵の高さ（PC・px）
-        type: number
-        description: 目安は500〜900px。未入力の場合は620px。
-      - name: visual_height_mobile
-        label: 扉絵の高さ（スマホ・px）
-        type: number
-        description: 目安は300〜700px。未入力の場合は480px。
-      - name: visual_scale
-        label: 扉絵メディアの拡大率
-        type: number
-        description: 1が標準。1.2で少し拡大、0.9で少し縮小。
-      - name: cursor_desktop_image
-        label: PCカーソル追従画像（透過PNG・GIF）
-        type: file
-        description: PCでカーソルを追いかける画像。空欄なら追従演出は表示しません。
-        options:
-          extensions:
-            - png
-            - gif
-      - name: cursor_mobile_image
-        label: スマホ通常画像（PNG・GIF）
-        type: file
-        description: スマホ画面の端に表示する画像。空欄の場合はPC用画像を使用します。
-        options:
-          extensions:
-            - png
-            - gif
-      - name: cursor_mobile_tap_image
-        label: PCクリック・スマホタップ後の画像（PNG・GIF）
-        type: file
-        description: PCでは追従キャラクターをクリック、スマホでは画面端のキャラクターをタップしたときに切り替わる画像。
-        options:
-          extensions:
-            - png
-            - gif
-      - name: cursor_size
-        label: キャラクター表示サイズ（px）
-        type: number
-        description: PC・スマホ共通の基本サイズ。目安は80〜160。
-      - name: cursor_mobile_position
-        label: スマホでの表示位置
-        type: select
-        options:
-          values:
-            - label: 右下
-              value: right
-            - label: 左下
-              value: left
-      - name: visual_caption
-        label: ビジュアル見出し
-        type: string
-      - name: visual_year
-        label: ビジュアル制作年
-        type: string
-      - name: works_eyebrow
-        label: WORKS見出し
-        type: string
-      - name: works_description
-        label: WORKS説明
-        type: string
-      - name: personal_eyebrow
-        label: 自主制作見出し（現在は非表示）
-        type: string
-      - name: personal_title
-        label: 自主制作タイトル
-        type: string
-      - name: personal_description
-        label: 自主制作説明（現在は非表示）
-        type: text
-      - name: contact_eyebrow
-        label: CONTACT見出し
-        type: string
-      - name: contact_title
-        label: CONTACTタイトル
-        type: string
-      - name: contact_message
-        label: お問い合わせ案内
-        type: text
-      - name: email
-        label: メールアドレス
-        type: string
-      - name: x_url
-        label: X URL
-        type: string
-      - name: instagram_url
-        label: Instagram URL
-        type: string
-      - name: footer_year
-        label: フッター年
-        type: string
-
+    description: MP4・GIF・PNG・JPG/JPEGを登録できます。空欄の場合は現在の動画を表示します。
+    options:
+      extensions:
+      - mp4
+      - webm
+      - gif
+      - png
+      - jpg
+      - jpeg
+  - name: visual_height_desktop
+    label: 扉絵の高さ（PC・px）
+    type: number
+    description: 目安は500〜900px。未入力の場合は620px。
+  - name: visual_height_mobile
+    label: 扉絵の高さ（スマホ・px）
+    type: number
+    description: 目安は300〜700px。未入力の場合は480px。
+  - name: visual_scale
+    label: 扉絵メディアの拡大率
+    type: number
+    description: 1が標準。1.2で少し拡大、0.9で少し縮小。
+  - name: cursor_desktop_image
+    label: PCカーソル追従画像（透過PNG・GIF）
+    type: file
+    description: PCでカーソルを追いかける画像。空欄なら追従演出は表示しません。
+    options:
+      extensions:
+      - png
+      - gif
+  - name: cursor_mobile_image
+    label: スマホ通常画像（PNG・GIF）
+    type: file
+    description: スマホ画面の端に表示する画像。空欄の場合はPC用画像を使用します。
+    options:
+      extensions:
+      - png
+      - gif
+  - name: cursor_mobile_tap_image
+    label: PCクリック・スマホタップ後の画像（PNG・GIF）
+    type: file
+    description: PCでは追従キャラクターをクリック、スマホでは画面端のキャラクターをタップしたときに切り替わる画像。
+    options:
+      extensions:
+      - png
+      - gif
+  - name: cursor_size
+    label: キャラクター表示サイズ（px）
+    type: number
+    description: PC・スマホ共通の基本サイズ。目安は80〜160。
+  - name: cursor_mobile_position
+    label: スマホでの表示位置
+    type: select
+    options:
+      values:
+      - label: 右下
+        value: right
+      - label: 左下
+        value: left
+  - name: visual_caption
+    label: ビジュアル見出し
+    type: string
+  - name: visual_year
+    label: ビジュアル制作年
+    type: string
+  - name: works_eyebrow
+    label: WORKS見出し
+    type: string
+  - name: works_description
+    label: WORKS説明
+    type: string
+  - name: personal_eyebrow
+    label: 自主制作見出し（現在は非表示）
+    type: string
+  - name: personal_title
+    label: 自主制作タイトル
+    type: string
+  - name: personal_description
+    label: 自主制作説明（現在は非表示）
+    type: text
+  - name: contact_eyebrow
+    label: CONTACT見出し
+    type: string
+  - name: contact_title
+    label: CONTACTタイトル
+    type: string
+  - name: contact_message
+    label: お問い合わせ案内
+    type: text
+  - name: email
+    label: メールアドレス
+    type: string
+  - name: x_url
+    label: X URL
+    type: string
+  - name: instagram_url
+    label: Instagram URL
+    type: string
+  - name: footer_year
+    label: フッター年
+    type: string
 settings:
   content:
     merge: true
