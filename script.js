@@ -40,9 +40,19 @@ function isVideoFile(path) {
   return /\.(mp4|webm)(?:[?#].*)?$/i.test(path || "");
 }
 
-function setHeroMedia(path) {
+function setHeroMedia(path, site = {}) {
   if (!heroMedia) return;
   heroMedia.replaceChildren();
+
+  const heroVisual = heroMedia.closest(".hero-visual");
+  if (heroVisual) {
+    const desktopHeight = Math.min(1400, Math.max(300, Number(site.visual_height_desktop) || 620));
+    const mobileHeight = Math.min(1000, Math.max(200, Number(site.visual_height_mobile) || 480));
+    const scale = Math.min(2.5, Math.max(0.5, Number(site.visual_scale) || 1));
+    heroVisual.style.setProperty("--hero-visual-height-desktop", `${desktopHeight}px`);
+    heroVisual.style.setProperty("--hero-visual-height-mobile", `${mobileHeight}px`);
+    heroVisual.style.setProperty("--hero-image-scale", String(scale));
+  }
 
   const mediaPath = path || "assets/uploads/walk.mp4";
   if (isVideoFile(mediaPath)) {
@@ -151,8 +161,8 @@ function setupCursorCharacter(site) {
     if (animationFrame !== null) return;
 
     const animate = () => {
-      currentX += (targetX - currentX) * 0.001;
-      currentY += (targetY - currentY) * 0.001;
+      currentX += (targetX - currentX) * 0.14;
+      currentY += (targetY - currentY) * 0.14;
       cursorCharacter.style.left = `${currentX}px`;
       cursorCharacter.style.top = `${currentY}px`;
 
@@ -183,7 +193,9 @@ function applySite(site) {
   setText("site-visual-year", site.visual_year);
   setText("site-works-eyebrow", site.works_eyebrow);
   setText("site-works-description", site.works_description);
+  setText("site-personal-eyebrow", site.personal_eyebrow);
   setText("site-personal-title", site.personal_title);
+  setText("site-personal-description", site.personal_description);
   setText("site-contact-eyebrow", site.contact_eyebrow);
   setText("site-contact-title", site.contact_title);
   setText("site-contact-message", site.contact_message);
@@ -205,7 +217,7 @@ function applySite(site) {
     a.href = urls[a.dataset.social] || "#";
   });
 
-  setHeroMedia(site.visual_media);
+  setHeroMedia(site.visual_media, site);
   setupCursorCharacter(site);
 }
 
@@ -511,11 +523,14 @@ async function loadContent() {
       throw new Error("データファイルを読み込めませんでした");
     }
 
-    const [works, personal, site] = await Promise.all([
+    const [worksData, personalData, site] = await Promise.all([
       worksRes.json(),
       personalRes.json(),
       siteRes.json()
     ]);
+
+    const works = Array.isArray(worksData) ? worksData : (worksData.items || []);
+    const personal = Array.isArray(personalData) ? personalData : (personalData.items || []);
 
     applySite(site);
 

@@ -121,7 +121,9 @@ h1{font-size:clamp(62px,7vw,104px);line-height:.95;letter-spacing:-.075em;margin
   position:relative;
   width:100%;
   min-width:0;
-  min-height:620px;
+  height:var(--hero-visual-height-desktop,620px);
+  min-height:0;
+  align-self:center;
   overflow:hidden;
   background:#e8e8e5;
 }
@@ -141,6 +143,8 @@ h1{font-size:clamp(62px,7vw,104px);line-height:.95;letter-spacing:-.075em;margin
   height:100%;
   object-fit:cover;
   display:block;
+  transform:scale(var(--hero-image-scale,1));
+  transform-origin:center;
 }
 
 .visual-caption{
@@ -229,7 +233,9 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
   }
 
   .hero-visual{
-    min-height:60vh;
+    height:var(--hero-visual-height-mobile,480px);
+    min-height:0;
+    align-self:stretch;
     grid-row:1;
   }
 
@@ -237,8 +243,21 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
   .work-section,.personal-section{padding:75px 5vw 82px}
   .section-heading{display:block}
   .section-description{margin-top:12px}
-  .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:35px 14px}
-  .personal-grid{gap:20px 12px}
+  .work-grid,.personal-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:28px 10px;
+  }
+  .work-meta{padding-top:8px;display:block}
+  .work-title{
+    font-size:10px;
+    line-height:1.5;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+  }
+  .work-sub,.work-year{font-size:8px}
+  .work-year{display:block;margin-top:3px}
   .filter-row{gap:17px;flex-wrap:wrap}
   .contact-section{padding:90px 8vw}
   footer{padding:22px 5vw;font-size:9px}
@@ -246,9 +265,13 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 
 @media(max-width:430px){
   nav{gap:11px}
-  .work-grid{grid-template-columns:1fr}
-  .personal-grid{grid-template-columns:1fr}
-  .personal-card .thumb{aspect-ratio:1.35/1}
+  .work-grid,.personal-grid{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:24px 8px;
+  }
+  .work-title{font-size:9px}
+  .work-sub,.work-year{font-size:7px}
+  .personal-card .thumb{aspect-ratio:1/1}
 }
 
 /* WORK MODAL */

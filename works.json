@@ -1,168 +1,199 @@
-[
-  {
-    "title": "「レプリカ」ジャケット制作",
-    "artist": "思想犯",
-    "year": "2026",
-    "date": "2026-11-28",
-    "category": "illustration",
-    "type": "CDジャケット",
-    "image": "assets/uploads/レプリカsample.png",
-    "gallery": [
-      "assets/uploads/レプリカimage sample　j.jpeg"
-    ],
-    "roles": [
-      "イラスト"
-    ],
-    "software": [
-      "CLIP STUDIO PAINT",
-      "Photoshop",
-      "Illustrator"
-    ],
-    "roles_other": "デザイン"
-  },
-  {
-    "title": "オールドフィクション",
-    "artist": "蒼ニ才",
-    "year": "2026",
-    "date": "2026-08-27",
-    "category": "mv",
-    "type": "フルアニメーションmv",
-    "image": "assets/uploads/オールドフィクション(2).00_01_24_15.静止画003.png",
-    "gallery": [
-      "assets/uploads/絵コンテ.png"
-    ],
-    "video_url": "https://youtu.be/CyRusvaN1UE?si=WwKnGzQiDM3e7Lu6",
-    "roles": [
-      "絵コンテ",
-      "作画",
-      "編集"
-    ],
-    "software": [
-      "CLIP STUDIO PAINT",
-      "Premiere Pro",
-      "After Effects"
-    ]
-  },
-  {
-    "title": "アンドロメダにおやすみ",
-    "artist": "蒼二才",
-    "year": "2026",
-    "date": "2026-05-28",
-    "category": "mv",
-    "type": "フルアニメーションmv",
-    "image": "assets/uploads/スクリーンショット 2026-07-21 17.19.36.png",
-    "gallery": [
-      "assets/uploads/image.png"
-    ],
-    "video_url": "https://youtu.be/lNPh8R8sceI?si=AZ2eR4idQ7wEeLlG",
-    "roles": [
-      "絵コンテ",
-      "作画",
-      "編集"
-    ],
-    "software": [
-      "CLIP STUDIO PAINT",
-      "Premiere Pro"
-    ]
-  },
-  {
-    "title": "キョリ",
-    "artist": "獺",
-    "year": "2025",
-    "date": "2025-12-12",
-    "category": "mv",
-    "type": "フルアニメーションmv",
-    "image": "assets/uploads/キョリサムネイル.png",
-    "video_url": "https://youtu.be/CsiS51JKU2g?si=eRsuJdwJaNvtxiOp",
-    "roles": [
-      "作画",
-      "編集"
-    ],
-    "software": [
-      "CLIP STUDIO PAINT",
-      "Premiere Pro",
-      "Blender"
-    ]
-  },
-  {
-    "title": "Blue",
-    "artist": "蒼二才",
-    "year": "2025",
-    "date": "2025-08-25",
-    "category": "mv",
-    "type": "フルアニメーションmv",
-    "image": "assets/uploads/blue_j.png",
-    "gallery": [
-      "assets/uploads/IMG_1293.JPG",
-      "assets/uploads/IMG_1294.JPG",
-      "assets/uploads/IMG_0130.JPG",
-      "assets/uploads/IMG_1296.JPG"
-    ],
-    "video_url": "https://youtu.be/PdlKW4VqgdU?si=n48njGt3BOL1KH3C",
-    "roles": [
-      "絵コンテ",
-      "作画",
-      "編集"
-    ],
-    "software": [
-      "CLIP STUDIO PAINT",
-      "Premiere Pro"
-    ]
-  },
-  {
-    "title": "「逃亡」ジャケット制作",
-    "artist": "思想犯",
-    "year": "2025",
-    "date": "2025-11-29",
-    "category": "illustration",
-    "type": "CDジャケット",
-    "image": "assets/uploads/逃亡 sample.png",
-    "gallery": [
-      "assets/uploads/j image sample.png"
-    ],
-    "roles": [
-      "イラスト"
-    ],
-    "software": [
-      "CLIP STUDIO PAINT",
-      "Photoshop"
-    ],
-    "roles_other": "デザイン"
-  },
-  {
-    "title": "張りぼてのアルメリア",
-    "artist": "デカニ",
-    "year": "2024",
-    "date": "2024-04-16",
-    "category": "mv",
-    "type": "フルアニメーションmv",
-    "image": "assets/uploads/サムネ.jpg",
-    "video_url": "https://youtu.be/dGKnEA3qlts?si=AB1HH-dHsH8CClF4",
-    "roles": [
-      "作画",
-      "編集"
-    ],
-    "software": [
-      "CLIP STUDIO PAINT",
-      "Premiere Pro"
-    ]
-  },
-  {
-    "title": "To The Moon",
-    "artist": "蒼二才",
-    "date": "2025-02-26",
-    "category": "mv",
-    "type": "フルアニメーションmv",
-    "image": "assets/uploads/サムネイル1.png",
-    "video_url": "https://youtu.be/TMeenBm26t0?si=7GT1lJqv0ABIsM55",
-    "roles": [
-      "絵コンテ",
-      "作画",
-      "編集"
-    ],
-    "software": [
-      "CLIP STUDIO PAINT",
-      "Premiere Pro"
-    ]
-  }
-]
+{
+  "items": [
+    {
+      "title": "「レプリカ」ジャケット制作",
+      "artist": "思想犯",
+      "year": "2026",
+      "date": "2026-11-28",
+      "category": "illustration",
+      "type": "CDジャケット",
+      "image": "assets/uploads/レプリカsample.png",
+      "gallery": [
+        "assets/uploads/レプリカimage sample　j.jpeg"
+      ],
+      "roles": [
+        "イラスト"
+      ],
+      "roles_other": "デザイン",
+      "software": [
+        "CLIP STUDIO PAINT",
+        "Photoshop",
+        "Illustrator"
+      ]
+    },
+    {
+      "title": "オールドフィクション mv",
+      "artist": "蒼ニ才",
+      "year": "2026",
+      "date": "2026-08-27",
+      "category": "mv",
+      "type": "フルアニメーションmv",
+      "image": "assets/uploads/オールドフィクション(2).00_01_24_15.静止画003.png",
+      "gallery": [
+        "assets/uploads/絵コンテ.png"
+      ],
+      "video_url": "https://youtu.be/CyRusvaN1UE?si=WwKnGzQiDM3e7Lu6",
+      "roles": [
+        "絵コンテ",
+        "作画",
+        "編集"
+      ],
+      "software": [
+        "CLIP STUDIO PAINT",
+        "Premiere Pro",
+        "After Effects"
+      ]
+    },
+    {
+      "title": "アンドロメダにおやすみ mv",
+      "artist": "蒼二才",
+      "year": "2026",
+      "date": "2026-05-28",
+      "category": "mv",
+      "type": "フルアニメーションmv",
+      "image": "assets/uploads/スクリーンショット 2026-07-21 17.19.36.png",
+      "gallery": [
+        "assets/uploads/image.png"
+      ],
+      "video_url": "https://youtu.be/lNPh8R8sceI?si=AZ2eR4idQ7wEeLlG",
+      "roles": [
+        "絵コンテ",
+        "作画",
+        "編集"
+      ],
+      "software": [
+        "CLIP STUDIO PAINT",
+        "Premiere Pro"
+      ]
+    },
+    {
+      "title": "キョリ mv",
+      "artist": "獺",
+      "year": "2025",
+      "date": "2025-12-12",
+      "category": "mv",
+      "type": "フルアニメーションmv",
+      "image": "assets/uploads/キョリサムネイル.png",
+      "gallery": [
+        "assets/uploads/キョリimage.png",
+        "assets/uploads/1.png",
+        "assets/uploads/2.png",
+        "assets/uploads/3.png",
+        "assets/uploads/back.png"
+      ],
+      "video_url": "https://youtu.be/CsiS51JKU2g?si=eRsuJdwJaNvtxiOp",
+      "roles": [
+        "作画",
+        "編集"
+      ],
+      "software": [
+        "CLIP STUDIO PAINT",
+        "Premiere Pro",
+        "Blender"
+      ]
+    },
+    {
+      "title": "Blue mv",
+      "artist": "蒼二才",
+      "year": "2025",
+      "date": "2025-08-25",
+      "category": "mv",
+      "type": "フルアニメーションmv",
+      "image": "assets/uploads/blue_j.png",
+      "gallery": [
+        "assets/uploads/IMG_1293.JPG",
+        "assets/uploads/IMG_1294.JPG",
+        "assets/uploads/IMG_0130.JPG",
+        "assets/uploads/IMG_1296.JPG"
+      ],
+      "video_url": "https://youtu.be/PdlKW4VqgdU?si=n48njGt3BOL1KH3C",
+      "roles": [
+        "絵コンテ",
+        "作画",
+        "編集"
+      ],
+      "software": [
+        "CLIP STUDIO PAINT",
+        "Premiere Pro"
+      ]
+    },
+    {
+      "title": "「逃亡」ジャケット制作",
+      "artist": "思想犯",
+      "year": "2025",
+      "date": "2025-11-29",
+      "category": "illustration",
+      "type": "CDジャケット",
+      "image": "assets/uploads/逃亡 sample.png",
+      "gallery": [
+        "assets/uploads/j image sample.png"
+      ],
+      "roles": [
+        "イラスト"
+      ],
+      "roles_other": "デザイン",
+      "software": [
+        "CLIP STUDIO PAINT",
+        "Photoshop"
+      ]
+    },
+    {
+      "title": "張りぼてのアルメリア mv",
+      "artist": "デカニ",
+      "year": "2024",
+      "date": "2024-04-16",
+      "category": "mv",
+      "type": "フルアニメーションmv",
+      "image": "assets/uploads/サムネ.jpg",
+      "video_url": "https://youtu.be/dGKnEA3qlts?si=AB1HH-dHsH8CClF4",
+      "roles": [
+        "作画",
+        "編集"
+      ],
+      "software": [
+        "CLIP STUDIO PAINT",
+        "Premiere Pro"
+      ]
+    },
+    {
+      "title": "To The Moon mv",
+      "artist": "蒼二才",
+      "date": "2025-02-26",
+      "category": "mv",
+      "type": "フルアニメーションmv",
+      "image": "assets/uploads/サムネイル1.png",
+      "video_url": "https://youtu.be/TMeenBm26t0?si=7GT1lJqv0ABIsM55",
+      "roles": [
+        "絵コンテ",
+        "作画",
+        "編集"
+      ],
+      "software": [
+        "CLIP STUDIO PAINT",
+        "Premiere Pro"
+      ]
+    },
+    {
+      "title": "追憶団地4号棟 mv",
+      "artist": "蒼二才",
+      "date": "2026-12-03",
+      "category": "mv",
+      "type": "ループアニメーションmv",
+      "image": "assets/uploads/IMG_1312.jpeg",
+      "gallery": [
+        "assets/uploads/イラスト.jpeg"
+      ],
+      "video_url": "https://youtu.be/KRkZkiL5T8I?si=jn4x2IZsGOI9E456",
+      "roles": [
+        "イメージボード",
+        "作画",
+        "編集"
+      ],
+      "software": [
+        "CLIP STUDIO PAINT",
+        "Premiere Pro",
+        "After Effects"
+      ]
+    }
+  ]
+}
