@@ -247,8 +247,8 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
   .section-heading{display:block}
   .section-description{margin-top:12px}
   .work-grid,.personal-grid{
-    grid-template-columns:repeat(3,minmax(0,1fr));
-    gap:28px 10px;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:28px 14px;
   }
   .work-meta{padding-top:8px;display:block}
   .work-title{
@@ -269,8 +269,8 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 @media(max-width:430px){
   nav{gap:11px}
   .work-grid,.personal-grid{
-    grid-template-columns:repeat(3,minmax(0,1fr));
-    gap:24px 8px;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:24px 12px;
   }
   .work-title{font-size:9px}
   .work-sub,.work-year{font-size:7px}
