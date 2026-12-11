@@ -44,5 +44,20 @@
       "CLIP STUDIO PAINT",
       "Premiere Pro"
     ]
+  },
+  {
+    "title": "a lonely space",
+    "date": "2026-12-11",
+    "type": "ループアニメーション",
+    "image": "assets/uploads/IMG_1328.jpeg",
+    "video_file": "assets/uploads/a lonely space.mp4",
+    "roles": [
+      "作画",
+      "編集"
+    ],
+    "software": [
+      "CLIP STUDIO PAINT",
+      "Premiere Pro"
+    ]
   }
 ]
