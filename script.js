@@ -26,7 +26,7 @@ function setText(id, value, multiline = false) {
   }
 }
 
-function escapeHtml(s) {
+function setToolsLine(id, value) { const el = document.getElementById(id); if (!el || value == null) return; const badges = {"CLIP STUDIO PAINT":"CSP","Premiere Pro":"Pr","After Effects":"Ae","Photoshop":"Ps","Blender":"Bl","Live2D":"L2"}; const names = String(value).split(/\u3000|\s{2,}|\s*\/\s*/).map(s => s.trim()).filter(Boolean); el.replaceChildren(...names.flatMap((name, i) => { const item = document.createElement("span"); item.className = "tool-item"; const badge = document.createElement("span"); badge.className = "tool-badge"; badge.setAttribute("aria-hidden", "true"); badge.textContent = badges[name] || name.slice(0, 2); item.append(badge, document.createTextNode(name)); return i ? [document.createTextNode(" "), item] : [item]; })); } function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, c => ({
     "&": "&amp;",
     "<": "&lt;",
@@ -195,8 +195,8 @@ function applySite(site) {
   setText("site-role", site.role);
   setText("site-bio", site.bio, true);
   setText("site-tools-heading", site.tools_heading);
-  setText("site-tools-line1", site.tools_line1);
-  setText("site-tools-line2", site.tools_line2);
+  setToolsLine("site-tools-line1", site.tools_line1);
+  setToolsLine("site-tools-line2", site.tools_line2);
   setText("site-visual-caption", site.visual_caption);
   setText("site-visual-year", site.visual_year);
   setText("site-works-eyebrow", site.works_eyebrow);
