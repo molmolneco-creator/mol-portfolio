@@ -260,13 +260,13 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
 
   .hero-visual{
     width:var(--hero-visual-width-mobile,100%);
-    height:var(--hero-visual-height-mobile,480px);
+    aspect-ratio:1/1;height:auto;
     min-height:0;
     align-self:stretch;
     grid-row:1;
   }
 
-  h1{font-size:54px;line-height:1}
+  h1{font-size:54px;line-height:1} .hero-video,.hero-image{object-fit:cover;object-position:center}
   .work-section{padding:60px 4.5vw 120px} .personal-section{padding:110px 4.5vw 120px}
   .section-heading{display:block}
   .section-description{margin-top:12px}
