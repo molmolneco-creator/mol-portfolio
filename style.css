@@ -55,7 +55,7 @@ nav{
   align-items:center;
   gap:clamp(16px,2.8vw,42px);
   font-size:11px;
-  letter-spacing:.08em;
+  letter-spacing:-.13em;
   color:#777;
 }
 
@@ -166,7 +166,7 @@ h1{font-size:clamp(54px,5.4vw,76px);line-height:.98;letter-spacing:-.075em;margi
 .work-section,.personal-section{padding:110px 5.2vw 120px}
 .section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:42px}
 .section-heading .eyebrow{margin-bottom:10px}
-h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.11em;font-weight:500;margin:0}
+h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.13em;font-weight:500;margin:0}
 .section-description{font-size:11px;color:#999;margin:0 0 5px}
 
 .filter-row{display:flex;gap:24px;margin:0 0 28px}
