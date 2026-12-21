@@ -63,22 +63,22 @@ nav a:hover,.hero-links a:hover,.contact-socials a:hover{color:#111}
 
 
 /* PLAYFUL ACCENTS (revert this commit to remove) */
-:root{--accent:#d96f47;--accent-soft:#f6cdb4}
-::selection{background:var(--accent-soft);color:var(--ink)}
-.eyebrow,.small-heading{display:inline-block;transform:rotate(-1.4deg)}
-.eyebrow::before,.small-heading::before{content:"●";color:var(--accent);font-size:6px;vertical-align:2px;margin-right:8px;letter-spacing:0}
-.small-heading{transform:rotate(-1deg)}
-nav a,.hero-links a,.contact-socials a,footer a{display:inline-block;transition:color .25s ease,transform .25s ease}
-nav a:hover,footer a:hover{color:var(--accent);transform:translateY(-1px) rotate(-1.5deg)}
-.hero-links a:hover,.contact-socials a:hover{color:var(--accent);transform:translateX(3px)}
-.social-row a{transition:color .25s ease,border-color .25s ease,transform .25s ease}
-.social-row a:hover{color:var(--accent);border-color:var(--accent);transform:translateY(-1px) rotate(-1.5deg)}
-.filter{transition:color .25s ease,transform .25s ease}
-.filter:hover{color:var(--accent);transform:translateY(-1px)}
-.work-card .work-title{transition:color .25s ease}
-.work-card:hover .work-title{color:var(--accent)}
-.mail-link{transition:color .25s ease,border-color .25s ease}
-.mail-link:hover{color:var(--accent);border-color:var(--accent)}
+
+
+.eyebrow,.small-heading{display:inline-block;transform:rotate(-2.5deg)}
+
+.small-heading{transform:rotate(-2.5deg)}
+nav a,.hero-links a,.contact-socials a,footer a{display:inline-block;transition:transform .25s ease}
+nav a:hover,footer a:hover{transform:translateY(-1px) rotate(-1.5deg)}
+.hero-links a:hover,.contact-socials a:hover{transform:translateX(3px)}
+.social-row a{transition:transform .25s ease}
+.social-row a:hover{transform:translateY(-1px) rotate(-1.5deg)}
+.filter{transition:transform .25s ease}
+.filter:hover{transform:translateY(-1px)}
+
+
+
+
 @media(prefers-reduced-motion:reduce){
   .eyebrow,.small-heading{transform:none}
   nav a,.hero-links a,.contact-socials a,footer a,.social-row a,.filter{transition:none}
@@ -175,7 +175,7 @@ h1{font-size:clamp(54px,5.4vw,76px);line-height:.98;letter-spacing:-.075em;margi
 
 .visual-caption{
   position:absolute;
-  left:28px;
+  right:28px;text-align:right;
   bottom:25px;
   z-index:1;
   font-size:9px;
