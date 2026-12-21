@@ -195,5 +195,24 @@
       "Premiere Pro",
       "After Effects"
     ]
+  },
+  {
+    "title": "昏夏 mv",
+    "artist": "portra",
+    "year": "2025",
+    "date": "2025-08-22",
+    "category": "mv",
+    "type": "フルアニメーションmv",
+    "video_url": "https://youtu.be/lTZ1usxSqRY",
+    "roles": [
+      "絵コンテ",
+      "作画",
+      "編集"
+    ],
+    "software": [
+      "CLIP STUDIO PAINT",
+      "Premiere Pro"
+    ],
+    "description": "ボカコレ2025夏参加曲。Vocal: 初音ミク / Music: portra / Movie: mol"
   }
 ]
