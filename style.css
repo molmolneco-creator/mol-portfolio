@@ -405,16 +405,16 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
   float:right;
   right:12px;
   top:8px;
-  margin:8px 12px -42px 0;
+  width:44px;height:44px;margin:8px 12px -52px 0;padding:0;border-radius:50%;transition:background .25s ease;
   border:0;
   background:#fff;
-  font-size:28px;
+  font-size:0;color:transparent;
   cursor:pointer;
   z-index:2;
   line-height:1;
 }
 
-.admin-hint{font-size:10px;color:#aaa;margin-top:16px}
+.admin-hint{font-size:10px;color:#aaa;margin-top:16px} .dialog-close::before,.dialog-close::after{content:"";position:absolute;left:50%;top:50%;width:20px;height:2px;border-radius:2px;background:#222;transform:translate(-50%,-50%) rotate(45deg)} .dialog-close::after{transform:translate(-50%,-50%) rotate(-45deg)} .dialog-close:hover{background:var(--soft)} .dialog-close:focus-visible{outline:2px solid #222;outline-offset:2px}
 
 /* THUMBNAIL RATIOS */
 .thumb.thumb-wide{aspect-ratio:16/9}
