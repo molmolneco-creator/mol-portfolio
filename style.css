@@ -130,7 +130,7 @@ h1{font-size:clamp(54px,5.4vw,76px);line-height:.98;letter-spacing:-.075em;margi
 .bio{font-size:13px;line-height:2;color:#666;margin:12px 0 38px}
 .tools{font-size:11px;line-height:2.1;color:#777}
 .small-heading{font-size:10px;letter-spacing:.16em;color:#aaa;margin:0 0 7px}
-.tools p{margin:0}
+.tools p{margin:0} .tool-item{white-space:nowrap;margin-right:14px} .tool-item:last-child{margin-right:0} .tool-badge{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 4px;margin-right:6px;border:1px solid #ddd;border-radius:999px;background:var(--soft);color:#666;font-size:7px;font-weight:700;letter-spacing:0;vertical-align:middle}
 
 .hero-links{
   display:flex;
@@ -204,7 +204,7 @@ h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.13em;font-weight:500;margin:0
 }
 
 .work-card{cursor:pointer;min-width:0}
-.thumb{aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:6px;background:var(--soft);display:flex;align-items:center;justify-content:center;transition:filter .3s}
+.thumb{aspect-ratio:16/9;position:relative;overflow:hidden;border-radius:3px;background:var(--soft);display:flex;align-items:center;justify-content:center;transition:filter .3s}
 .thumb:after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.16),transparent 60%);pointer-events:none}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
 .work-card:hover .thumb img{transform:scale(1.035)}
