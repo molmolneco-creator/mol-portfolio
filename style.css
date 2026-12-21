@@ -175,8 +175,8 @@ h1{font-size:clamp(54px,5.4vw,76px);line-height:.98;letter-spacing:-.075em;margi
 
 .visual-caption{
   position:absolute;
-  right:28px;text-align:right;
-  bottom:25px;
+  right:12px;text-align:right;
+  bottom:10px;
   z-index:1;
   font-size:9px;
   letter-spacing:.14em;
@@ -187,7 +187,7 @@ h1{font-size:clamp(54px,5.4vw,76px);line-height:.98;letter-spacing:-.075em;margi
 .visual-caption span{margin-left:20px}
 
 /* WORKS */
-.work-section,.personal-section{padding:110px 6.5vw 120px}
+.work-section,.personal-section{padding:110px 8vw 120px}
 .section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:42px}
 .section-heading .eyebrow{margin-bottom:10px}
 h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.13em;font-weight:500;margin:0}
@@ -200,7 +200,7 @@ h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.13em;font-weight:500;margin:0
 .work-grid,.personal-grid{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:64px 4.2vw;
+  gap:72px 5vw;
 }
 
 .work-card{cursor:pointer;min-width:0}
@@ -216,7 +216,7 @@ h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.13em;font-weight:500;margin:0
 
 /* PERSONAL WORKS */
 .personal-section{background:#f8f8f6}
-.personal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+.personal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:64px} .work-grid>*:nth-child(3n),.personal-grid>*:nth-child(2n){transform:translateY(36px)}
 .personal-card .thumb{aspect-ratio:16/9}
 
 /* CONTACT */
@@ -267,12 +267,12 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
   }
 
   h1{font-size:54px;line-height:1} .hero-video,.hero-image{object-fit:cover;object-position:center}
-  .work-section{padding:60px 4.5vw 120px} .personal-section{padding:110px 4.5vw 120px}
-  .section-heading{display:block}
+  .work-section{padding:60px 6vw 120px} .personal-section{padding:110px 6vw 120px}
+  .section-heading{display:block} .work-grid>*:nth-child(3n){transform:none} .work-grid>*:nth-child(2n),.personal-grid>*:nth-child(2n){transform:translateY(24px)}
   .section-description{margin-top:12px}
   .work-grid,.personal-grid{
     grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:32px 18px;
+    gap:40px 22px;
   }
   .work-meta{padding-top:8px;display:block}
   .work-title{
@@ -294,7 +294,7 @@ footer a:first-child{font-size:17px;font-weight:700;color:#222;letter-spacing:-1
   nav{gap:11px}
   .work-grid,.personal-grid{
     grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:28px 16px;
+    gap:36px 20px;
   }
   .work-title{font-size:9px}
   .work-sub,.work-year{font-size:7px}
