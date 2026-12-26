@@ -231,6 +231,9 @@
     "category": "mv",
     "type": "フルアニメーションmv",
     "image": "assets/uploads/maigo-maxresdefault.jpg",
+    "gallery": [
+      "assets/uploads/maigo-storyboard.png"
+    ],
     "video_url": "https://youtu.be/Q0N6h64AZSw",
     "roles": [
       "絵コンテ",
