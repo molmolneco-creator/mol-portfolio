@@ -216,7 +216,7 @@ h2{font-size:clamp(28px,4vw,46px);letter-spacing:-.13em;font-weight:500;margin:0
 
 /* PERSONAL WORKS */
 .personal-section{background:#f8f8f6}
-.personal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:72px 64px} .work-grid>*:nth-child(3n+2){transform:translateY(24px)} .work-grid>*:nth-child(3n){transform:translateY(48px)} .personal-grid>*:nth-child(2n){transform:translateY(40px)}
+.personal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:72px 64px} .work-grid>*:nth-child(3n+2){transform:translateY(40px)} .work-grid>*:nth-child(3n){transform:translateY(80px)} .personal-grid>*:nth-child(2n){transform:translateY(64px)}
 .personal-card .thumb{aspect-ratio:16/9}
 
 /* CONTACT */
