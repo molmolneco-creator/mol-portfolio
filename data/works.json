@@ -222,5 +222,25 @@
       "Premiere Pro"
     ],
     "description": "ボカコレ2025夏参加曲。Vocal: 初音ミク / Music: portra / Movie: mol"
+  },
+  {
+    "title": "まいご mv",
+    "artist": "白紙文集",
+    "year": "2026",
+    "date": "2026-12-25",
+    "category": "mv",
+    "type": "フルアニメーションmv",
+    "image": "assets/uploads/maigo-maxresdefault.jpg",
+    "video_url": "https://youtu.be/Q0N6h64AZSw",
+    "roles": [
+      "絵コンテ",
+      "作画",
+      "編集"
+    ],
+    "software": [
+      "CLIP STUDIO PAINT",
+      "Premiere Pro"
+    ],
+    "description": "Vocal: アン / Music: ヒカリ / Guitar: Aobato Studio / Piano: iroha / Soprano Recorder: ぱとり / Bass: Moiri / Drums: Taiki Mizumoto / Mixing＆Mastering: 中村フミト / Movie: mol"
   }
 ]
